@@ -33,6 +33,5 @@ sleep(3)
 driver.find_element("xpath","(//input[@class='inputtext _58mg _5dba _2ph-'])[5]").send_keys("reshma@gmail.com")
 sleep(2)
 driver.find_element("xpath","(//input[@class='inputtext _58mg _5dba _2ph-'])[7]").send_keys("reshma@21")
-sleep(2)
 driver.find_element("xpath","(//button[text()='Sign Up'])[1]").click()
 
