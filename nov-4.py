@@ -1,0 +1,25 @@
+from selenium.webdriver import Chrome,ChromeOptions
+from time import sleep
+opts=ChromeOptions()
+opts.add_experimental_option("detach",True)
+driver=Chrome(options=opts)
+driver.get("https://blinkit.com/")
+driver.maximize_window()
+sleep(2)
+driver.refresh()
+sleep(3)
+driver.find_element("xpath","//button[text()='Detect my location']").click()
+sleep(3)
+driver.find_element("xpath","//div[@class='SearchBar__AnimationWrapper-sc-16lps2d-1 iJnYYS']").click()
+sleep(3)
+driver.find_element("xpath","//input[@class='SearchBarContainer__Input-sc-hl8pft-3 irVxjq']").send_keys("milk")
+sleep(3)
+driver.find_element("xpath","(//div[@class='tw-flex-0 tw-flex tw-w-full tw-flex-row'])[1]").click()
+sleep(3)
+driver.find_element("xpath","(//div[text()='ADD'])[1]").click()
+sleep(3)
+cart=int(input("enter the value:"))
+for _ in range(cart):
+    sleep(3)
+    driver.find_element("xpath","//span[@class='icon-plus tw-inline-flex tw-mr-2 tw-font-extrabold']").click()
+    
